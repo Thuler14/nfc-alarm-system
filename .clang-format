@@ -1,0 +1,4 @@
+BasedOnStyle: LLVM
+AllowShortBlocksOnASingleLine: Always
+AllowShortIfStatementsOnASingleLine: AllIfsAndElse
+SpacesBeforeTrailingComments: 2
